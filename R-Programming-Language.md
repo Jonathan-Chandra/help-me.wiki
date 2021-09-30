@@ -41,5 +41,20 @@ To assign a variable in *R*, we use ```<-``` such as ```a <- b```, which assigns
 > c = a + b
 > ```
 
+Variables and data are saved automatically in your R session. Opening the same project will load variables back so that you do not have to re-declare them. This may cause an issue in the future. to remove a single variable, type in `rm({variable name})`. 
+> Example:
+> ```r
+> rm(a) # This will remove variable a
+> ```
+_**Remember:**_ R variable values can be overwritten, so be careful.
+```r
+a<-30 # Set variable a to 30
+b<-40 # Set variable b to 40
+a<-b # The previous value of a will be lost to set a = b
+a # This will print 40
+```
+
+
+To remove all variables in your session, use `rm(list=ls())gc()`. `ls()` returns a vector list of all variables currently saved within your session and `gc()` calls the R garbage collector. Do not worry about how the R garbage collector works. In short, it frees up some memory.
 #### References
 [R Primitives](https://swcarpentry.github.io/r-novice-inflammation/13-supp-data-structures/)
