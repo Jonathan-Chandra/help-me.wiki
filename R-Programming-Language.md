@@ -5,7 +5,7 @@ R is a programming language designed for mathematic analysis. This wiki page is 
 # R [Primitive Types](https://github.com/Jonathan-Chandra/help-me/wiki/General-Terminology#primitive-data-type)
 
 1. character - a single letter, number, or symbol (Example: `a`, `!`, `\`, `2`)
-2. numeric - (decimal or real) This is pretty self explanatory. (Example: 1, 2.5, <img src="https://latex.codecogs.com/gif.image?\dpi{200}&space;\bg_white&space;\inline&space;\pi" title="\bg_white \inline \pi" />
+2. numeric - (decimal or real) This is pretty self explanatory. (Example: 1, 2.5, <img src="https://latex.codecogs.com/gif.image?\dpi{200}&space;\bg_white&space;\inline&space;\pi" title="\bg_white \inline \pi" />)
 3. integer - A whole number that is either positive, negative, or 0.
 4. logical - a boolean value, either `TRUE` or `FALSE`
 5. complex - a complex number in <img src="https://latex.codecogs.com/gif.image?\dpi{200}&space;\bg_white&space;\inline&space;\mathbb{C}" title="\bg_white \inline \mathbb{C}" />
