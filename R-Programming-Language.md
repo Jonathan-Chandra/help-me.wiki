@@ -10,7 +10,8 @@ R is a programming language designed for mathematic analysis. This wiki page is 
 4. logical - a boolean value, either `TRUE` or `FALSE`
 5. complex - a complex number in <img src="https://latex.codecogs.com/gif.image?\dpi{200}&space;\bg_white&space;\inline&space;\mathbb{C}" title="\bg_white \inline \mathbb{C}" />
 > Example: 
-> <img src="https://latex.codecogs.com/gif.image?\dpi{200}&space;\bg_white&space;\inline&space;1&plus;i=1&plus;\sqrt{-1}" title="\bg_white \inline 1+i=1+\sqrt{-1}" />
+>
+> <img src="https://latex.codecogs.com/gif.image?\dpi{150}&space;\bg_white&space;\inline&space;1&plus;i=1&plus;\sqrt{-1}" title="\bg_white \inline 1+i=1+\sqrt{-1}" />
 
 ## Installing Packages
 
