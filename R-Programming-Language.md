@@ -2,6 +2,8 @@
 
 R is a programming language designed for mathematic analysis. This wiki page is designed as a reference to students currently enrolled in a statistical class or lab with no programming experience. 
 
+# R [Primitive Types](https://github.com/Jonathan-Chandra/help-me/wiki/General-Terminology#definitions)
+
 ## Installing Packages
 
 *R* allows for installation of collections of functions and data sets already 
