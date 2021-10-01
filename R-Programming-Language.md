@@ -58,6 +58,6 @@ a # This will print 40
 To remove all variables in your session, use `rm(list=ls())gc()`. `ls()` returns a vector list of all variables currently saved within your session and `gc()` calls the R garbage collector. Do not worry about how the R garbage collector works. In short, it frees up some memory.
 
 # [Data Frames](https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/data.frame)
-Data frames are an object commonly returned when calling functions.
+Data frames are an object commonly returned when calling functions such as reading a csv file.
 #### References
 [R Primitives](https://swcarpentry.github.io/r-novice-inflammation/13-supp-data-structures/)
